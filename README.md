@@ -40,8 +40,6 @@ SimLog stores flights and settings on your device. It has no SimLog account, ana
 
 SimLog contacts GitHub Releases to check for app updates when you open the app or tap **Settings → Check for updates**. GitHub receives your IP address. When an update is available, **Download** opens the APK link in your browser. Android asks you to confirm installation.
 
-## Copyright & License
+## Copyright & Licence
 
-Copyright © 2026 Iko. All rights reserved.
-
-This code and its assets are proprietary. You may not copy, modify, distribute, or use this project (in whole or in part) commercially without explicit written permission from the author.
+Copyright © 2026 Iko. All rights reserved. See [LICENSE](./LICENSE).
