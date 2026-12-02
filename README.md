@@ -39,3 +39,9 @@ Use **Menu → Export flights as CSV** to create a spreadsheet copy of the logbo
 SimLog stores flights and settings on your device. It has no SimLog account, analytics, or advertising. SimBrief receives your saved Pilot ID when you request an import. NOTAMET and NOAA/NWS receive your selected airport codes when you request NOTAMs or weather. The services receive your IP address when your device connects. Android’s document picker saves backups and CSV exports with flight details and notes to the location you select.
 
 SimLog contacts GitHub Releases to check for app updates when you open the app or tap **Settings → Check for updates**. GitHub receives your IP address. When an update is available, **Download** opens the APK link in your browser. Android asks you to confirm installation.
+
+## Copyright & License
+
+Copyright © 2026 iko-san. All rights reserved.
+
+This code and its assets are proprietary. You may not copy, modify, distribute, or use this project (in whole or in part) commercially without explicit written permission from the author.
