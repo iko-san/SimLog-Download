@@ -42,6 +42,6 @@ SimLog contacts GitHub Releases to check for app updates when you open the app o
 
 ## Copyright & License
 
-Copyright © 2026 iko-san. All rights reserved.
+Copyright © 2026 Iko. All rights reserved.
 
 This code and its assets are proprietary. You may not copy, modify, distribute, or use this project (in whole or in part) commercially without explicit written permission from the author.
