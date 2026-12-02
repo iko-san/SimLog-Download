@@ -8,9 +8,9 @@ Open **Menu → Settings** to choose Light, Dark or Follow device. Motion contro
 
 In **Settings → Display**, choose ICAO or IATA airport codes and a date format. Airports without an IATA code display their ICAO code. In **Settings → Flight logging**, use **Add network** to add a choice alongside VATSIM, IVAO, Offline, and Other.
 
-Choose a simulator from the flight editor or use **Other simulator…** to save one for future flights. Search the aircraft list by name or ICAO code. You can also add either kind of entry under **Settings → Flight logging**. The aircraft list is included with the app for offline use. [FAA Aircraft Type Designators](https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.current/documentNumber/7360.1)
+Choose a simulator from the flight editor or use **Other simulator…** to save one for future flights. Search the aircraft list by name or ICAO code. You can also add either kind of entry under **Settings → Flight logging**. The aircraft list is included with the app for offline use.
 
-In **Departure** and **Arrival**, type an ICAO code, IATA code, aerodrome name, or city. Tap a suggestion to fill the airport code in your preferred format. Suggestions work offline, and you can still type a simulator-specific code manually. [OurAirports data](https://ourairports.com/data/)
+In **Departure** and **Arrival**, type an ICAO code, IATA code, aerodrome name, or city. Tap a suggestion to fill the airport code in your preferred format. Suggestions work offline, and you can still type a simulator-specific code manually.
 
 Flight distances and **Totals** are in nautical miles. Leave distance blank to use the direct distance between known airports, or enter the distance you flew.
 
@@ -18,7 +18,7 @@ Use the **Filters** icon in the Logbook search bar or beside **Time by aircraft*
 
 ## SimBrief
 
-Generate a flight plan in SimBrief. In **Menu → Settings → SimBrief Pilot ID**, enter the numeric ID from your SimBrief account settings. **Import from SimBrief** opens a draft with the airports, aircraft, flight number, planned block time, and optional **Route** field. It uses the planned route distance when available. Known aircraft match the picker, and new aircraft are added to it. Review the date, time, and distance before saving. SimLog sends your Pilot ID to SimBrief only when you request an import. [Navigraph’s SimBrief API documentation](https://developers.navigraph.com/docs/simbrief/fetching-ofp-data)
+Generate a flight plan in SimBrief. In **Menu → Settings → SimBrief Pilot ID**, enter the numeric ID from your SimBrief account settings. **Import from SimBrief** opens a draft with the airports, aircraft, flight number, planned block time, and optional **Route** field. It uses the planned route distance when available. Known aircraft match the picker, and new aircraft are added to it. Review the date, time, and distance before saving. SimLog sends your Pilot ID to SimBrief only when you request an import.
 
 Open the **Briefing** tab and import a SimBrief plan. Tap an airport’s NOTAMs button to look it up immediately, or load current METARs and TAFs for both airports. **Load weather** sends the ICAO codes to the NOAA/NWS Aviation Weather Center. Import from Logbook to open a draft for logging. [Aviation Weather Center Data API](https://aviationweather.gov/data/api/)
 
