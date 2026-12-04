@@ -1,6 +1,6 @@
 # SimLog
 
-SimLog is the first **FULLY FREE** native Android logbook for flight simulation. Add flights by hand, review recent activity and aircraft totals, and search or edit your logbook offline. Your flights and preferences are stored on your device.
+SimLog is the first **FREE** native Android logbook for flight simulation. Add flights by hand, review recent activity and aircraft totals, and search or edit your logbook offline. Your flights and preferences are stored on your device.
 
 ## Settings
 
